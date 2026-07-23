@@ -1,59 +1,67 @@
-import myImage from "../assets/sasi.jpg";
+import myImage from "../assets/kiran.png";
+
 function Home() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center overflow-hidden pt-20"
+      className="relative min-h-screen flex items-center overflow-hidden pt-24"
     >
-      {/* Background glowing blobs */}
-      <div className="absolute top-20 left-10 w-72 h-72 bg-teal-500 rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob"></div>
-      <div className="absolute top-40 right-10 w-72 h-72 bg-cyan-500 rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob animation-delay-2000"></div>
-      <div className="absolute -bottom-8 left-40 w-72 h-72 bg-blue-500 rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob animation-delay-4000"></div>
+      <div className="absolute top-24 left-[-4rem] w-80 h-80 rounded-full bg-haze/50 blur-3xl animate-float pointer-events-none"></div>
+      <div className="absolute bottom-10 right-[-3rem] w-96 h-96 rounded-full bg-accent-soft/80 blur-3xl animate-float animation-delay-2000 pointer-events-none"></div>
+      <div className="absolute top-1/2 left-1/3 w-64 h-64 rounded-full bg-mist-deep/60 blur-3xl animate-float animation-delay-4000 pointer-events-none"></div>
 
-      {/* Container for content */}
-      <div className="relative max-w-6xl mx-auto px-6 py-12 flex flex-col-reverse md:flex-row items-center justify-between gap-12 w-full z-10">
-        {/* Left side: Text */}
-        <div className="md:flex-1 text-center md:text-left flex flex-col items-center md:items-start group">
-          <p className="text-teal-400 font-semibold tracking-wide uppercase mb-3 drop-shadow-sm">
-            Welcome to my portfolio
+      <div className="relative max-w-6xl mx-auto px-6 py-12 flex flex-col-reverse md:flex-row items-center justify-between gap-14 w-full z-10">
+        <div className="md:flex-1 text-center md:text-left flex flex-col items-center md:items-start animate-rise">
+          <p className="text-accent font-semibold tracking-[0.16em] uppercase text-sm mb-4">
+            Civil Engineer · Site Engineer
           </p>
-          <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold mb-6 text-slate-100 leading-tight">
-            Hi, I'm <br className="hidden md:block" />
-            <span className="bg-linear-to-r from-teal-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent">
-              Sashisekhar Thapa
-            </span>
+          <h1 className="font-display text-5xl sm:text-6xl lg:text-[4.25rem] font-semibold mb-6 text-ink leading-[1.1]">
+            Hi, I'm{" "}
+            <span className="block text-accent mt-1">Kiran Bhandari</span>
           </h1>
 
-          <p className="text-lg md:text-xl mb-10 text-slate-300 max-w-lg leading-relaxed">
-            Civil Engineer with expertise in design, project management, and
-            technical instruction. Passionate about delivering quality
-            engineering solutions and fostering academic excellence.
+          <p className="text-lg md:text-xl mb-8 text-muted max-w-lg leading-relaxed">
+            Building safer communities through construction supervision,
+            geohazard mitigation, and sustainable infrastructure across Bagamati
+            Province.
           </p>
 
-          <div className="flex gap-4">
+          <div className="flex flex-wrap gap-2.5 mb-9 justify-center md:justify-start">
+            {["NEC Reg. 80604", "Site Engineer", "Bagamati Province"].map(
+              (item) => (
+                <span
+                  key={item}
+                  className="px-3 py-1.5 text-xs font-semibold rounded-lg bg-surface/90 border border-line text-muted"
+                >
+                  {item}
+                </span>
+              ),
+            )}
+          </div>
+
+          <div className="flex flex-wrap gap-4 justify-center md:justify-start">
             <a
               href="#projects"
-              className="bg-teal-500 text-slate-900 px-8 py-3.5 rounded-full font-bold shadow-[0_0_20px_rgba(20,184,166,0.3)] hover:shadow-[0_0_25px_rgba(20,184,166,0.6)] hover:-translate-y-1 transition-all duration-300"
+              className="btn-primary px-8 py-3.5 rounded-xl font-bold"
             >
               View My Work
             </a>
             <a
               href="#contact"
-              className="bg-slate-800 text-white px-8 py-3.5 rounded-full font-bold border border-slate-700 hover:bg-slate-700 hover:-translate-y-1 transition-all duration-300"
+              className="btn-secondary px-8 py-3.5 rounded-xl font-bold"
             >
               Contact Me
             </a>
           </div>
         </div>
 
-        {/* Right side: Image */}
-        <div className="md:flex-1 w-full max-w-md relative group perspective">
-          <div className="absolute -inset-1 bg-linear-to-r from-teal-500 to-cyan-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
-          <div className="relative transform transition-all duration-500 hover:scale-[1.02] hover:rotate-1">
+        <div className="md:flex-1 w-full max-w-md relative group animate-rise">
+          <div className="absolute -inset-3 rounded-[1.75rem] bg-linear-to-br from-accent-soft via-haze/40 to-transparent -rotate-2 transition-transform duration-500 group-hover:rotate-0"></div>
+          <div className="relative overflow-hidden rounded-[1.5rem] border border-line soft-card">
             <img
               src={myImage}
-              alt="Sashisekhar Thapa"
-              className="w-full h-auto aspect-square object-cover rounded-2xl shadow-2xl border border-slate-800/50"
+              alt="Kiran Bhandari"
+              className="w-full h-auto aspect-square object-cover transition-transform duration-700 group-hover:scale-[1.03]"
             />
           </div>
         </div>

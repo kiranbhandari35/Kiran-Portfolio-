@@ -1,34 +1,29 @@
-Personal Portfolio Website
+# Kiran Bhandari — Personal Portfolio
 
-This repository contains my personal portfolio website, created to showcase my skills, projects, and professional background as a web developer. The website is designed with a modern, clean interface and focuses on performance, responsiveness, and user experience.
+Personal portfolio website for **Kiran Bhandari**, Civil Engineer and Site Engineer, showcasing professional experience, research, projects, and skills.
 
-Overview
+## Overview
 
-The portfolio serves as a central place to present my work, highlight the technologies I use, and provide an easy way for visitors to learn more about me and explore my projects. It reflects my approach to building scalable, maintainable, and visually appealing web applications.
+The site presents construction supervision work under the Social Development Ministry (Bagamati Province), academic projects in landslide stabilization and structural safety, ongoing geohazard research, and technical skills in civil engineering software.
 
-Features
+## Features
 
-Responsive design for all screen sizes
+- Responsive design for all screen sizes
+- Modern dark UI with teal accents
+- Research and projects sections with detail popups
+- Skills showcase
+- Contact form via EmailJS
 
-Modern and minimal UI
+## Technologies Used
 
-Projects section with live demo and source code links
+- Frontend: React, JavaScript
+- Styling: Tailwind CSS
+- Build tool: Vite
 
-Skills showcase with visual styling
+## Scripts
 
-Clean layout and smooth user interactions
-
-Optimized for performance and accessibility
-
-Technologies Used
-
-Frontend: React, JavaScript
-
-Styling: Tailwind CSS
-
-Tools: Git, GitHub, Figma
-
-Live Website
-
-The portfolio is live and accessible here:
-https://pathakprakash.com.np
+```bash
+npm run dev
+npm run build
+npm run preview
+```

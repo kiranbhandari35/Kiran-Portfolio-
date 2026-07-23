@@ -1,131 +1,140 @@
-import { } from "react-icons/fa";
-
 function About() {
+  const details = [
+    {
+      label: "Email",
+      value: "kb2718201@gmail.com",
+      href: "mailto:kb2718201@gmail.com",
+    },
+    {
+      label: "Phone",
+      value: "+977-9849473541",
+      href: "tel:+9779849473541",
+    },
+    { label: "Education", value: "BE Civil Engineering · CGPA 3.54" },
+    { label: "Position", value: "Site Engineer" },
+    { label: "Membership", value: "NEC 80604 · Civil A" },
+  ];
+
   return (
-    <section id="about" className="relative py-24 px-6 overflow-hidden">
-      <div className="max-w-6xl mx-auto">
+    <section
+      id="about"
+      className="relative py-28 px-6 overflow-hidden section-alt"
+    >
+      <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-4 inline-block relative">
+          <h2 className="section-title text-4xl md:text-5xl mb-4 inline-block relative">
             About Me
-            <span className="absolute -bottom-2 left-[5%] w-[90%] h-1 bg-teal-500 rounded-full"></span>
+            <span className="absolute -bottom-2 left-[10%] w-[80%] h-1 bg-accent/70 rounded-full"></span>
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          {/* Left Column: Text */}
-          <div className="relative z-10">
-            <h3 className="text-2xl font-bold text-white mb-6 leading-relaxed">
-              I'm a dedicated{" "}
-              <span className="text-teal-400">Civil Engineer</span> committed to
-              excellence in design and education.
+        <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          <div className="lg:col-span-7">
+            <p className="text-accent text-xs font-bold uppercase tracking-[0.2em] mb-5">
+              Introduction
+            </p>
+
+            <h3 className="font-display text-3xl md:text-[2.15rem] font-semibold text-ink leading-[1.25] mb-8">
+              Dedicated{" "}
+              <span className="text-accent">Civil Engineer</span>
+              <span className="block mt-2 text-ink font-normal text-[1.55rem] md:text-[1.75rem]">
+                focused on sustainable development and quality construction.
+              </span>
             </h3>
 
-            <div className="space-y-5 text-slate-300 text-lg leading-relaxed text-justify">
+            <div className="text-muted text-base md:text-[1.05rem] leading-[1.8] max-w-xl text-justify [&_p+_p]:mt-3">
               <p>
-                Hello! I am Sashisekhar Thapa, a Civil Engineer with a passion
-                for both structural design and technical education. With a
-                Bachelor's degree in Civil Engineering from Tribhuvan University
-                and extensive professional experience, I bring expertise in
-                engineering software, project management, and collaborative
-                teaching.
+                Hello! I am Kiran Bhandari, a highly motivated Civil Engineer
+                with a strong academic and professional background. I am
+                committed to applying engineering principles for sustainable
+                development and stay interested in emerging theories and
+                scientific advancements that can advance the field.
               </p>
-
               <p>
-                My career spans roles as a Laboratory Instructor, Lecturer, and
-                Civil Engineer, where I've guided students through complex
-                engineering concepts and supervised real-world projects. I'm
-                proficient in AutoCAD, Civil 3D, ArcGIS, and other
-                industry-standard tools, combined with strong analytical and
-                programming capabilities.
+                I hold a Bachelor of Engineering in Civil Engineering from
+                Khwopa Engineering College (Purbanchal University) with a CGPA
+                of 3.54. As a Site Engineer under the Social Development
+                Ministry, Bagamati Province, I supervise construction, conduct
+                field surveys, and verify contractor works for community
+                infrastructure projects.
               </p>
-
               <p>
-                I'm committed to continuous learning, mentoring the next
-                generation of engineers, and delivering high-quality engineering
-                solutions that make a tangible impact. My experience in both
-                academia and industry positions me uniquely to bridge
-                theoretical knowledge with practical application.
+                I am an active member of the Nepal Engineering Council and
+                continue research on geohazard mitigation and landslide-affected
+                road design in Chaukidanda, Nepal.
               </p>
             </div>
 
-            <div className="mt-8 flex gap-4">
-              <a
-                href="#contact"
-                className="inline-flex items-center gap-2 text-teal-400 font-semibold hover:text-cyan-400 transition-colors group"
-              >
-                Let's work together
-                <span className="group-hover:translate-x-2 transition-transform duration-300">
-                  →
-                </span>
-              </a>
-            </div>
+            <a
+              href="#contact"
+              className="inline-flex items-center gap-2 mt-10 text-accent font-semibold hover:text-accent-hover transition-colors group"
+            >
+              Let's work together
+              <span className="group-hover:translate-x-1.5 transition-transform duration-300">
+                →
+              </span>
+            </a>
           </div>
 
-          {/* Right Column: Info Card */}
-          <div className="relative">
-            <div className="absolute inset-0 bg-teal-500/10 blur-[100px] rounded-full"></div>
-            <div className="relative bg-slate-800/60 backdrop-blur-md p-8 rounded-2xl border border-slate-700/50 shadow-xl">
-              {/* Left border accent */}
-              <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-teal-400 to-cyan-500 rounded-l-2xl"></div>
-
-              <div className="space-y-5 pl-4">
-                <div>
-                  <p className="text-slate-400 text-sm font-medium mb-1">Name:</p>
-                  <p className="text-white text-lg font-semibold">Sashisekhar Thapa</p>
-                </div>
-
-                <div>
-                  <p className="text-slate-400 text-sm font-medium mb-1">Email:</p>
-                  <p className="text-white text-lg font-semibold">sashishekharthapa@gmail.com</p>
-                </div>
-
-                <div>
-                  <p className="text-slate-400 text-sm font-medium mb-1">Phone:</p>
-                  <p className="text-white text-lg font-semibold">+977 9869003789</p>
-                </div>
-
-                <div>
-                  <p className="text-slate-400 text-sm font-medium mb-1">Address:</p>
-                  <p className="text-white text-lg font-semibold">Lalitpur, Nepal</p>
-                </div>
-
-                <div>
-                  <p className="text-slate-400 text-sm font-medium mb-1">Education:</p>
-                  <p className="text-white text-lg font-semibold">Graduate in Civil Engineering</p>
-                </div>
-
-                <div>
-                  <p className="text-slate-400 text-sm font-medium mb-1">Position:</p>
-                  <p className="text-white text-lg font-semibold">Lecturer & Lab Assistant</p>
-                </div>
-
-                {/* Divider + View CV Button */}
-                <div className="border-t border-slate-700/60 pt-4 flex justify-end">
-                  <a
-                    href="/Sasishekhar_CV.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-teal-400 border border-teal-500/40 rounded-lg hover:bg-teal-500/10 hover:border-teal-400/70 transition-all duration-200"
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      className="w-4 h-4"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    >
-                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                      <polyline points="14 2 14 8 20 8" />
-                      <line x1="12" y1="18" x2="12" y2="12" />
-                      <line x1="9" y1="15" x2="15" y2="15" />
-                    </svg>
-                    View CV
-                  </a>
-                </div>
+          <div className="lg:col-span-5">
+            <div className="rounded-2xl border border-line bg-surface p-8 md:p-9 sticky top-28 shadow-[0_1px_2px_rgba(28,43,38,0.03),0_12px_28px_rgba(28,43,38,0.05)]">
+              <div className="mb-8 pb-6 border-b border-line">
+                <p className="text-accent text-xs font-bold uppercase tracking-[0.2em] mb-2">
+                  Profile
+                </p>
+                <p className="font-display text-2xl font-semibold text-ink">
+                  Kiran Bhandari
+                </p>
+                <p className="text-muted text-sm mt-1">
+                  Site Engineer · Civil Engineer
+                </p>
               </div>
+
+              <dl className="space-y-5">
+                {details.map((item) => (
+                  <div key={item.label}>
+                    <dt className="text-[11px] font-bold uppercase tracking-[0.14em] text-muted mb-1.5">
+                      {item.label}
+                    </dt>
+                    <dd className="text-[15px] font-semibold text-ink leading-snug">
+                      {item.href ? (
+                        <a
+                          href={item.href}
+                          className="hover:text-accent transition-colors break-all"
+                        >
+                          {item.value}
+                        </a>
+                      ) : (
+                        item.value
+                      )}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+
+              <a
+                href="/kiran_cv.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-9 w-full inline-flex items-center justify-center gap-2 px-4 py-3.5 text-sm font-semibold rounded-xl border border-accent/25 text-accent hover:bg-accent hover:text-surface transition-all duration-200"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  className="w-4 h-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="12" y1="18" x2="12" y2="12" />
+                  <line x1="9" y1="15" x2="15" y2="15" />
+                </svg>
+                View CV
+              </a>
             </div>
           </div>
         </div>

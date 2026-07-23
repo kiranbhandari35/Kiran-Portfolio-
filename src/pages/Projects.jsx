@@ -4,164 +4,144 @@ import ProjectPopup from "./ProjectPopup";
 
 const projects = [
   {
-    image: "/projects/traffic-survey.png",
-    imageAlt: "Traffic Survey at Prithivi Highway",
-    name: "Traffic Volume Survey and Analysis at Prithivi Highway Intersection of Nepal",
+    image: "/projects/hospital-1.jpeg",
+    images: [
+      "/projects/hospital-1.jpeg",
+      "/projects/hospital-2.jpeg",
+      "/projects/hospital-3.jpeg",
+    ],
+    imageAlt: "Bajrabarahi Hospital construction",
+    name: "15-Bedded Primary Hospital Building — Bajrabarahi Hospital",
     description:
-      "At Civil Engineering and Research Consultancy (CERC) Pvt. Ltd., I conducted 24-hour manual traffic counts at key intersections, classifying vehicles into motorized and non-motorized categories. I systematically organized the hourly traffic data into structured spreadsheets to ensure accuracy and facilitate further analysis.",
+      "Site engineering support for the construction of the 15-bedded primary hospital building of Bajrabarahi Hospital in Godawori, Lalitpur, ensuring works aligned with design drawings, specifications, and technical standards.",
     link: "#",
-    tags: ["Traffic Survey", "Data Analysis", "Transport Planning"],
+    tags: ["Site Engineering", "Hospital", "Construction"],
     details: {
-      organization: "Civil Engineering and Research Consultancy (CERC) Pvt. Ltd.",
-      role: "Civil Engineer (Field Researcher)",
-      duration: "2023",
-      highlights: [
-        "Executed continuous 24-hour classified traffic volume counts at a major intersection along Prithivi Highway",
-        "Categorized traffic into vehicle classes including two-wheelers, cars, buses, trucks, and non-motorized transport",
-        "Prepared hourly traffic flow datasets and validated them for consistency and accuracy",
-        "Analyzed peak hour factors (PHF), directional distribution, and modal composition",
-        "Identified congestion patterns and critical load periods affecting intersection performance",
-        "Supported transport planning decisions including road widening and signalization strategies",
-      ],
-      outcomes: [
-        "Delivered accurate traffic data used for transport planning decisions",
-        "Identified critical congestion windows to inform signalization strategies",
-        "Provided actionable insights for road widening feasibility studies",
-      ],
-    },
-  },
-  {
-    image: "/projects/water-supply.png",
-    imageAlt: "Water Supply Engineering Course",
-    name: "Water Supply Engineering Course",
-    description:
-      "Designed and delivered a comprehensive Water Supply Engineering course covering demand analysis, source selection, treatment processes, and distribution system design — with a focus on sustainable solutions for hilly regions of Nepal.",
-    link: "#",
-    tags: ["Course Design", "Water Systems", "Education"],
-    details: {
-      organization: "Independent Academic Program",
-      role: "Course Designer & Instructor",
-      duration: "2022 – Present",
-      highlights: [
-        "Designed a comprehensive curriculum covering water demand analysis, source selection, and distribution system design",
-        "Developed practical modules on intake structures, sedimentation tanks, filtration, and disinfection processes",
-        "Integrated real-world case studies from urban and rural water supply systems in Nepal",
-        "Guided students in hydraulic calculations including pipe network analysis and reservoir design",
-        "Prepared visual teaching materials, diagrams, and simplified design procedures for better understanding",
-        "Focused on sustainable and gravity-based water supply systems suitable for hilly regions",
-      ],
-      outcomes: [
-        "Improved student understanding of end-to-end water supply system design",
-        "Enhanced ability to apply hydraulic calculations to real-world scenarios",
-        "Strengthened student capacity to design sustainable systems for Nepal's terrain",
-      ],
-    },
-  },
-  {
-    image: "/projects/surveying.png",
-    imageAlt: "Surveying & Highway Engineering",
-    name: "Surveying & Highway Engineering",
-    description:
-      "Delivered practical instruction on Surveying (I, II, III) and Hill Road Engineering with supervised field camps, real terrain-based road layout planning, and AutoCAD drafting — bridging classroom theory with hands-on fieldwork.",
-    link: "#",
-    tags: ["Surveying", "AutoCAD", "Field Work"],
-    details: {
-      organization: "Academic & Field Training Programs",
-      role: "Instructor / Field Supervisor",
-      duration: "2021 – Present",
-      highlights: [
-        "Delivered practical training in Surveying I, II, and III including leveling, traversing, and contour mapping",
-        "Supervised field camps involving total station, theodolite, and GPS-based surveying techniques",
-        "Trained students in route alignment, cross-sectioning, and hill road design principles",
-        "Guided real terrain-based road layout planning considering slope stability and drainage",
-        "Introduced students to AutoCAD for plotting survey data and preparing engineering drawings",
-        "Emphasized accuracy, error adjustment, and field data validation techniques",
-      ],
-      outcomes: [
-        "Students developed confidence in operating total stations and theodolites independently",
-        "Field camp completion rate improved through structured supervision",
-        "Strengthened student ability to produce professional engineering drawings in AutoCAD",
-      ],
-    },
-  },
-  {
-    image: "/projects/soil-concrete-lab.png",
-    imageAlt: "Soil Mechanics & Concrete Technology Labs",
-    name: "Soil Mechanics & Concrete Technology Labs",
-    description:
-      "Developed and instructed comprehensive laboratory courses covering soil classification, compaction, permeability, shear strength, and concrete testing — linking standard testing protocols with real-world construction practices.",
-    link: "#",
-    tags: ["Labs", "Materials Testing", "Analysis"],
-    details: {
-      organization: "Engineering College Laboratory Program",
-      role: "Lab Instructor / Coordinator",
-      duration: "2021 – Present",
-      highlights: [
-        "Conducted laboratory experiments on soil classification, compaction, permeability, and shear strength",
-        "Supervised concrete testing including slump test, compressive strength, and mix design procedures",
-        "Ensured proper use of lab equipment and adherence to standard testing protocols (IS/ASTM)",
-        "Guided students in interpreting test results and preparing technical lab reports",
-        "Developed structured lab manuals to simplify complex geotechnical and material concepts",
-        "Linked theoretical concepts with real-world construction practices",
-      ],
-      outcomes: [
-        "Improved accuracy of student lab reports through structured guidance",
-        "Reduced equipment misuse incidents through protocol training",
-        "Enabled students to confidently interpret geotechnical and material test results",
-      ],
-    },
-  },
-  {
-    image: "/projects/internship.png",
-    imageAlt: "Civil Engineering Internship Project",
-    name: "Civil Engineering Internship Project",
-    description:
-      "Prepared detailed structural drawings, performed quantity take-offs and cost estimation, and supported site inspections for residential and public infrastructure projects at Picasso Consultant Pvt. Ltd.",
-    link: "#",
-    tags: ["Structural Drawings", "Cost Estimation", "AutoCAD"],
-    details: {
-      organization: "Picasso Consultant Pvt. Ltd.",
-      role: "Civil Engineering Intern",
-      duration: "2022",
-      highlights: [
-        "Prepared detailed structural drawings for residential and public infrastructure projects",
-        "Performed quantity take-offs and cost estimation using standard engineering practices",
-        "Assisted in site inspections and monitored construction activities for compliance with design",
-        "Used AutoCAD for drafting plans, elevations, and reinforcement detailing",
-        "Collaborated with senior engineers on project planning and technical documentation",
-        "Gained hands-on experience in real-world engineering workflows and client requirements",
-      ],
-      outcomes: [
-        "Delivered complete drawing sets for multiple infrastructure projects on schedule",
-        "Gained proficiency in real-world AutoCAD drafting and reinforcement detailing",
-        "Built foundational experience in client-facing engineering documentation",
-      ],
-    },
-  },
-  {
-    image: "/projects/soil-mechanics-yt.png",
-    imageAlt: "Soil Mechanics Full Course",
-    name: "Soil Mechanics Full Course (YouTube)",
-    description:
-      "Created and delivered a complete undergraduate Soil Mechanics video course on YouTube, covering consolidation, shear strength, permeability, and more — improving accessibility to quality engineering education for remote learners.",
-    link: "#",
-    tags: ["Online Teaching", "Soil Mechanics", "YouTube"],
-    details: {
-      organization: "Online Education Platform (YouTube)",
-      role: "Content Creator & Instructor",
+      organization: "Social Development Ministry, Bagamati Province",
+      role: "Site Engineer",
       duration: "2023 – Present",
       highlights: [
-        "Created a complete Soil Mechanics video course covering all undergraduate-level topics",
-        "Explained complex concepts like consolidation, shear strength, and permeability in a simplified manner",
-        "Structured lessons progressively from basic principles to advanced numerical problems",
-        "Used diagrams, animations, and real-life examples to enhance conceptual clarity",
-        "Helped students prepare for exams and competitive engineering tests",
-        "Improved accessibility to quality engineering education for remote and self-learning students",
+        "Supervised daily construction activities for the 15-bedded primary hospital building",
+        "Checked compliance with design drawings, specifications, and technical standards",
+        "Supported field assessment and planning related to community health infrastructure",
+        "Verified contractor bills and quantities against approved estimates and contracts",
       ],
       outcomes: [
-        "Reached students across Nepal who lacked access to quality in-person instruction",
-        "Positive feedback on exam preparedness and conceptual understanding",
-        "Established an online presence as a trusted civil engineering educator",
+        "Helped maintain quality and compliance on a critical public hospital project",
+        "Strengthened practical experience in institutional building construction supervision",
+      ],
+    },
+  },
+  {
+    image: "/projects/college-building-1.jpeg",
+    images: [
+      "/projects/college-building-1.jpeg",
+      "/projects/college-building-2.jpeg",
+      "/projects/college-building-3.jpeg",
+    ],
+    imageAlt: "Khwopa Secondary School college building",
+    name: "College Building — Khwopa Secondary School, Bhaktapur",
+    description:
+      "Contributed as Site Engineer to the construction of the college building of Khwopa Secondary School in Bhaktapur, with focus on site supervision, standards compliance, and quantity verification.",
+    link: "#",
+    tags: ["Site Engineering", "Education", "Construction"],
+    details: {
+      organization: "Social Development Ministry, Bagamati Province",
+      role: "Site Engineer",
+      duration: "2023 – Present",
+      highlights: [
+        "Monitored construction progress for the college building project",
+        "Conducted field visits and surveys for assessment and planning",
+        "Ensured works followed approved drawings and technical standards",
+        "Verified completed quantities and contractor documentation",
+      ],
+      outcomes: [
+        "Supported delivery of educational infrastructure in Bhaktapur",
+        "Applied site supervision practices across community building projects",
+      ],
+    },
+  },
+  {
+    image: "/projects/site-engineer-1.jpeg",
+    images: [
+      "/projects/site-engineer-1.jpeg",
+      "/projects/site-engineer-2.jpeg",
+    ],
+    imageAlt: "Site Engineer field work",
+    name: "Site Engineer — Social Development Ministry, Bagamati Province",
+    description:
+      "Serving as Site Engineer at Public Construction Implementation Unit, Kavrepalanchok (Sept 2023 – Jul 2024) and Social Development Office, Lalitpur (Jul 2024 onwards), supervising construction and community infrastructure works.",
+    link: "#",
+    tags: ["Supervision", "Surveys", "Quantity Verification"],
+    details: {
+      organization:
+        "Public Construction Implementation Unit, Kavrepalanchok & Social Development Office, Lalitpur",
+      role: "Site Engineer",
+      duration: "Sept 2023 – Present",
+      highlights: [
+        "Monitored and supervised daily construction activities for compliance with designs and specs",
+        "Conducted field visits and surveys in remote areas for school buildings and community infrastructure",
+        "Verified contractor bills and quantities against approved estimates and contract documents",
+        "Supported planning and assessment of public construction works under Bagamati Province",
+      ],
+      outcomes: [
+        "Delivered consistent site oversight across provincial development projects",
+        "Improved coordination between field assessment, planning, and construction compliance",
+      ],
+    },
+  },
+  {
+    image: "/projects/sisneri-1.jpeg",
+    images: [
+      "/projects/sisneri-1.jpeg",
+      "/projects/sisneri-2.jpeg",
+      "/projects/sisneri-3.jpeg",
+    ],
+    imageAlt: "Sisneri Landslide Stabilization project",
+    name: "Landslide Stabilization — Sisneri Landslide, Solukhumbu",
+    description:
+      "Final-year project with a team of four on landslide stabilization at Sisneri, Solukhumbu, building proficiency in GeoStudio, ArcGIS, AutoCAD, and office documentation tools.",
+    link: "#",
+    tags: ["Landslide", "GeoStudio", "ArcGIS", "AutoCAD"],
+    details: {
+      organization: "Khwopa Engineering College — Final Year Project",
+      role: "Team Member (Team of Four)",
+      duration: "2022",
+      highlights: [
+        "Completed landslide stabilization work for Sisneri Landslide, Solukhumbu",
+        "Gained practical knowledge through teamwork and field-oriented analysis",
+        "Became proficient in GeoStudio, ArcGIS, and AutoCAD",
+        "Used Excel, Word, and PowerPoint for analysis and reporting",
+      ],
+      outcomes: [
+        "Delivered a complete final-year landslide stabilization project",
+        "Built strong software and documentation skills for geotechnical work",
+      ],
+    },
+  },
+  {
+    image: "/projects/uav-survey-1.jpeg",
+    images: ["/projects/uav-survey-1.jpeg", "/projects/uav-survey-2.jpeg"],
+    imageAlt: "SAP2000 and surveying training",
+    name: "SAP2000, GNSS & UAV Survey Training",
+    description:
+      "Completed a 25-day SAP2000 training on structural analysis and building codes, plus a 2-day intensive program on GNSS surveying, UAV survey, and geospatial data processing.",
+    link: "#",
+    tags: ["SAP2000", "GNSS", "UAV", "Training"],
+    details: {
+      organization: "Professional Training Programs",
+      role: "Trainee",
+      duration: "Training",
+      highlights: [
+        "Completed 25-day SAP2000 training covering structural analysis and building codes",
+        "Gained proficiency drafting and designing civil plans with AutoCAD",
+        "Completed 2-day intensive GNSS surveying, UAV survey, and data processing training",
+        "Gained hands-on experience in drone operations and geospatial mapping workflows",
+        "Also completed public speaking and 150-hour Advance Office Package training",
+      ],
+      outcomes: [
+        "Expanded structural analysis capability with SAP2000",
+        "Added modern surveying and geospatial data skills for field and mapping work",
       ],
     },
   },
@@ -176,16 +156,16 @@ function Projects() {
   const visible = showAll ? projects : projects.slice(0, INITIAL_COUNT);
 
   return (
-    <section id="projects" className="py-24 px-6 relative bg-slate-900/50">
+    <section id="projects" className="py-24 px-6 relative section-alt">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-4 inline-block relative">
+          <h2 className="section-title text-4xl md:text-5xl mb-4 inline-block relative">
             Projects
-            <span className="absolute -bottom-2 left-[5%] w-[90%] h-1 bg-teal-500 rounded-full"></span>
+            <span className="absolute -bottom-2 left-[10%] w-[80%] h-1 bg-accent/70 rounded-full"></span>
           </h2>
-          <p className="text-slate-300 mt-6 max-w-2xl mx-auto text-lg">
-            My professional projects and academic contributions in civil
-            engineering and education.
+          <p className="text-muted mt-6 max-w-2xl mx-auto text-lg">
+            Professional site works, academic projects, and technical trainings
+            in civil engineering.
           </p>
         </div>
 
@@ -193,12 +173,11 @@ function Projects() {
           {visible.map((project, idx) => (
             <div
               key={idx}
-              className="group relative rounded-2xl bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 overflow-hidden hover:shadow-[0_0_30px_rgba(20,184,166,0.15)] transition-all duration-500 hover:-translate-y-2 flex flex-col h-full"
+              className="group relative soft-card rounded-2xl overflow-hidden transition-all duration-500 hover:-translate-y-1.5 flex flex-col h-full"
             >
-              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-teal-500 to-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
+              <div className="absolute top-0 left-0 w-full h-1 bg-accent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
 
-              {/* Image */}
-              <div className="relative w-full h-48 bg-slate-900/60 overflow-hidden">
+              <div className="relative w-full h-48 bg-mist-deep overflow-hidden">
                 {project.image ? (
                   <img
                     src={project.image}
@@ -206,22 +185,18 @@ function Projects() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 ) : (
-                  <div className="w-full h-full flex items-center justify-center">
-                    <div className="text-center">
-                      <div className="text-4xl mb-2 opacity-20">📐</div>
-                      <p className="text-slate-600 text-xs">Add image in projects array</p>
-                    </div>
+                  <div className="w-full h-full flex items-center justify-center text-muted text-xs">
+                    Add image in projects array
                   </div>
                 )}
               </div>
 
-              {/* Content */}
               <div className="p-7 grow flex flex-col">
-                <h3 className="text-lg font-bold mb-3 text-slate-100 group-hover:text-teal-400 transition-colors leading-snug">
+                <h3 className="text-lg font-bold mb-3 text-ink group-hover:text-accent transition-colors leading-snug">
                   {project.name}
                 </h3>
 
-                <p className="text-slate-300 text-sm mb-5 grow leading-relaxed line-clamp-4">
+                <p className="text-muted text-sm mb-5 grow leading-relaxed line-clamp-4">
                   {project.description}
                 </p>
 
@@ -229,17 +204,17 @@ function Projects() {
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 text-xs font-medium bg-slate-900/80 text-teal-300 rounded-full border border-teal-500/20"
+                      className="px-3 py-1 text-xs font-medium bg-accent-soft text-accent rounded-lg"
                     >
                       {tag}
                     </span>
                   ))}
                 </div>
 
-                <div className="pt-4 border-t border-slate-700/50">
+                <div className="pt-4 border-t border-line">
                   <button
                     onClick={() => setSelected(project)}
-                    className="w-full flex items-center justify-center gap-2 bg-teal-500 hover:bg-teal-400 text-slate-900 py-2.5 rounded-xl font-bold text-sm transition-colors shadow-lg"
+                    className="w-full flex items-center justify-center gap-2 btn-primary py-2.5 rounded-xl font-bold text-sm"
                   >
                     Read More →
                   </button>
@@ -249,24 +224,31 @@ function Projects() {
           ))}
         </div>
 
-        {/* Show More / Less */}
         <div className="flex justify-center mt-12">
           <button
             onClick={() => {
               if (showAll) {
-                window.scrollTo({ top: document.getElementById("projects").offsetTop - 80, behavior: "smooth" });
+                window.scrollTo({
+                  top: document.getElementById("projects").offsetTop - 80,
+                  behavior: "smooth",
+                });
               }
               setShowAll(!showAll);
             }}
-            className="group flex items-center gap-3 px-8 py-3.5 rounded-full border border-teal-500/50 text-teal-400 font-semibold hover:bg-teal-500 hover:text-slate-900 transition-all duration-300 shadow-[0_0_15px_rgba(45,212,191,0.1)] hover:shadow-[0_0_25px_rgba(45,212,191,0.4)]"
+            className="group flex items-center gap-3 px-8 py-3.5 rounded-xl border border-accent text-accent font-semibold hover:bg-accent hover:text-surface transition-all duration-300"
           >
-            {showAll ? "See Less" : `See More (${projects.length - INITIAL_COUNT} more)`}
-            <span className={`transition-transform duration-300 ${showAll ? "rotate-180" : "rotate-0"}`}>↓</span>
+            {showAll
+              ? "See Less"
+              : `See More (${projects.length - INITIAL_COUNT} more)`}
+            <span
+              className={`transition-transform duration-300 ${showAll ? "rotate-180" : "rotate-0"}`}
+            >
+              ↓
+            </span>
           </button>
         </div>
       </div>
 
-      {/* Popup */}
       {selected && (
         <ProjectPopup project={selected} onClose={() => setSelected(null)} />
       )}

@@ -4,68 +4,78 @@ import ResearchPopup from "./ResearchPopup";
 
 const research = [
   {
-    image: "/research/rc-building.png",
-    imageAlt: "G+4 RC Building 3D Model",
+    image: "/research/geohazards-1.jpeg",
+    images: [
+      "/research/geohazards-1.jpeg",
+      "/research/geohazards-2.jpeg",
+      "/research/geohazards-3.jpeg",
+    ],
+    imageAlt: "Geohazard mitigation research in Chaukidanda",
     title:
-      "Numerical Modeling, Analysis and Structural Design of G+4 RC Building with Re-entrant Corners.",
+      "Mitigating Geohazards in Chaukidanda, Nepal: Addressing Floods and Landslides for Sustainable Development",
     description:
-      "Led a team of five to perform a structural analysis and design of a residential structure in Nepal. Performed ETABS analysis and designed the structure using IS 1893:2016, IS 456:2000, and IS 13920:2016. Published in Asian Journal of Engineering and Technology (2025).",
-    link: "https://doi.org/10.24203/wpvg1q26",
-    tags: ["ETABS", "Structural Analysis", "IS Codes", "Published"],
+      "Ongoing research on landslide mitigation and the design of an 8 km road affected by landslides in Chaukidanda, Nepal. The work focuses on stability analysis and designing better road alignment, especially in damaged filling areas.",
+    link: "#",
+    tags: ["Geohazards", "Landslides", "Road Design", "Ongoing"],
     details: {
-      authors: "Thapa, A., Thapa, S., Thapa, K., and Gwachha, J.",
-      journal: "Asian Journal of Engineering and Technology",
-      year: "2025",
-      doi: "10.24203/wpvg1q26",
+      journal: "Ongoing Research Work",
+      year: "2024 – Present",
       highlights: [
-        "Led a team of five for structural analysis and design",
-        "Performed ETABS analysis on a G+4 RC building with re-entrant corners",
-        "Designed using IS 1893:2016, IS 456:2000, and IS 13920:2016",
-        "Studied the effect of re-entrant corners on structural behavior",
-        "Published in a peer-reviewed international journal",
+        "Conducting research on landslide mitigation along an 8 km road corridor in Chaukidanda, Nepal",
+        "Performing stability analysis of landslide-affected and damaged filling areas",
+        "Designing improved road alignment for safer and more sustainable access",
+        "Addressing floods and landslides as part of sustainable development goals",
+        "Applying civil engineering principles to real-world geohazard challenges",
       ],
     },
   },
   {
-    image: "/research/rigid-pavement.png",
-    imageAlt: "Rigid Pavement FEM Model",
+    image: "/research/sisneri-1.jpeg",
+    images: [
+      "/research/sisneri-1.jpeg",
+      "/research/sisneri-2.jpeg",
+      "/research/sisneri-3.jpeg",
+    ],
+    imageAlt: "Sisneri Landslide Stabilization",
     title:
-      "Mechanistic Modeling of Rigid Pavement Subject to Traffic and Environment Loads",
+      "Landslide Stabilization over Sisneri Landslide, Solukhumbu, Nepal",
     description:
-      "Built a finite element model of a Continuously Reinforced Concrete Pavement (CRCP) slab by explicitly modeling cracks and subgrade interaction, and validated it with experimental results. A coupled thermal-mechanical analysis was performed to study stress distribution and deflection profiles, while creep effects were incorporated to evaluate long-term pavement performance under realistic loading conditions.",
+      "Final-year project completed with a team of four on landslide stabilization at Sisneri, Solukhumbu. Gained practical experience and proficiency in GeoStudio, ArcGIS, AutoCAD, Excel, Word, and PowerPoint.",
     link: "#",
-    tags: ["FEM", "CRCP", "Abaqus", "Thermal-Mechanical"],
+    tags: ["Landslide", "GeoStudio", "ArcGIS", "Final Year"],
     details: {
-      journal: "Academic Research Project",
-      year: "2023",
+      journal: "Final Year Academic Project",
+      year: "2022",
       highlights: [
-        "Built a finite element model of a CRCP slab in Abaqus",
-        "Explicitly modeled cracks and subgrade interaction",
-        "Validated model with experimental results",
-        "Performed coupled thermal-mechanical analysis",
-        "Studied stress distribution and deflection profiles",
-        "Incorporated creep effects for long-term performance evaluation",
+        "Completed landslide stabilization study as a team of four",
+        "Applied GeoStudio for geotechnical and stability-related analysis",
+        "Used ArcGIS and AutoCAD for mapping, drafting, and design support",
+        "Documented findings using Excel, Word, and PowerPoint",
+        "Built practical knowledge in geohazard assessment and mitigation planning",
       ],
     },
   },
   {
-    image: "/research/asphalt-mix.png",
-    imageAlt: "Asphalt Mix Testing",
-    title: "Asphalt Mix Performance Evaluation for Sustainable Pavement Design",
+    image: "/research/base-isolation-1.jpeg",
+    images: [
+      "/research/base-isolation-1.jpeg",
+      "/research/base-isolation-2.jpeg",
+      "/research/base-isolation-3.jpeg",
+    ],
+    imageAlt: "Adjustable Base Isolation Pier System",
+    title: "Adjustable Base Isolation Pier System",
     description:
-      "Conducted under the supervision of Dr. Pradeep Kumar Shrestha. Performed laboratory tests on aggregates including abrasion and crushing value, as well as bitumen tests such as penetration, viscosity, ductility, and softening point. Carried out Marshall stability and flow tests to evaluate pavement strength and overall performance.",
+      "Mini-project on the effects of earthquakes on building structures, developed and presented for National Earthquake Safety Day in Bhaktapur — emphasizing earthquake-resistant design and structural safety for the local community.",
     link: "#",
-    tags: ["Marshall Test", "Bitumen", "Lab Testing", "Pavement Design"],
+    tags: ["Earthquake", "Base Isolation", "Structural Safety"],
     details: {
-      supervisor: "Dr. Pradeep Kumar Shrestha",
-      journal: "Academic Research Project",
-      year: "2023",
+      journal: "National Earthquake Safety Day — Mini Project",
+      year: "Academic",
       highlights: [
-        "Performed aggregate tests — abrasion and crushing value",
-        "Conducted bitumen tests — penetration, viscosity, ductility, softening point",
-        "Carried out Marshall stability and flow tests",
-        "Evaluated pavement strength and overall mix performance",
-        "Aimed at sustainable pavement design solutions",
+        "Developed a mini-project on earthquake effects on building structures",
+        "Presented findings during National Earthquake Safety Day in Bhaktapur",
+        "Communicated the importance of earthquake-resistant design to the community",
+        "Focused on structural safety concepts including base isolation principles",
       ],
     },
   },
@@ -76,17 +86,17 @@ function Research() {
 
   return (
     <section id="research" className="py-24 px-6 relative overflow-hidden">
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-cyan-500/5 rounded-full blur-[120px] pointer-events-none"></div>
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-haze/30 rounded-full blur-[100px] pointer-events-none"></div>
 
       <div className="max-w-6xl mx-auto relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-4 inline-block relative">
+          <h2 className="section-title text-4xl md:text-5xl mb-4 inline-block relative">
             Research Works
-            <span className="absolute -bottom-2 left-[5%] w-[90%] h-1 bg-teal-500 rounded-full"></span>
+            <span className="absolute -bottom-2 left-[10%] w-[80%] h-1 bg-accent/70 rounded-full"></span>
           </h2>
-          <p className="text-slate-400 mt-6 max-w-2xl mx-auto text-lg">
-            Academic research and published works in structural and civil
-            engineering.
+          <p className="text-muted mt-6 max-w-2xl mx-auto text-lg">
+            Research and academic work in geohazard mitigation, landslide
+            stabilization, and earthquake-safe design.
           </p>
         </div>
 
@@ -94,12 +104,11 @@ function Research() {
           {research.map((item, idx) => (
             <div
               key={idx}
-              className="group relative rounded-2xl bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 overflow-hidden hover:shadow-[0_0_30px_rgba(20,184,166,0.15)] transition-all duration-500 hover:-translate-y-2 flex flex-col"
+              className="group relative soft-card rounded-2xl overflow-hidden transition-all duration-500 hover:-translate-y-1.5 flex flex-col"
             >
-              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-teal-500 to-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
+              <div className="absolute top-0 left-0 w-full h-1 bg-accent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
 
-              {/* Image */}
-              <div className="relative w-full h-52 bg-slate-900/60 overflow-hidden">
+              <div className="relative w-full h-52 bg-mist-deep overflow-hidden">
                 {item.image ? (
                   <img
                     src={item.image}
@@ -107,24 +116,18 @@ function Research() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 ) : (
-                  <div className="w-full h-full flex items-center justify-center">
-                    <div className="text-center">
-                      <div className="text-5xl mb-2 opacity-20">🏗️</div>
-                      <p className="text-slate-600 text-xs">
-                        Add image in research array
-                      </p>
-                    </div>
+                  <div className="w-full h-full flex items-center justify-center text-muted text-xs">
+                    Add image in research array
                   </div>
                 )}
               </div>
 
-              {/* Content */}
               <div className="p-6 flex flex-col flex-1">
-                <h3 className="text-lg font-bold text-slate-100 group-hover:text-teal-400 transition-colors mb-3 leading-snug">
+                <h3 className="text-lg font-bold text-ink group-hover:text-accent transition-colors mb-3 leading-snug">
                   {item.title}
                 </h3>
 
-                <p className="text-slate-400 text-sm leading-relaxed mb-4 flex-1 line-clamp-4">
+                <p className="text-muted text-sm leading-relaxed mb-4 flex-1 line-clamp-4">
                   {item.description}
                 </p>
 
@@ -132,17 +135,17 @@ function Research() {
                   {item.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 text-xs font-medium bg-slate-900/80 text-teal-300 rounded-full border border-teal-500/20"
+                      className="px-3 py-1 text-xs font-medium bg-accent-soft text-accent rounded-lg"
                     >
                       {tag}
                     </span>
                   ))}
                 </div>
 
-                <div className="pt-4 border-t border-slate-700/50">
+                <div className="pt-4 border-t border-line">
                   <button
                     onClick={() => setSelected(item)}
-                    className="w-full inline-flex items-center justify-center gap-2 bg-teal-500 hover:bg-teal-400 text-slate-900 px-5 py-2.5 rounded-xl font-bold text-sm transition-colors shadow-lg"
+                    className="w-full inline-flex items-center justify-center gap-2 btn-primary px-5 py-2.5 rounded-xl font-bold text-sm"
                   >
                     Read More →
                   </button>
@@ -153,7 +156,6 @@ function Research() {
         </div>
       </div>
 
-      {/* Popup */}
       {selected && (
         <ResearchPopup item={selected} onClose={() => setSelected(null)} />
       )}

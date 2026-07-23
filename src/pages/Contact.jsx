@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
-import { FaPaperPlane } from "react-icons/fa";
+import { FaPaperPlane, FaEnvelope, FaPhoneAlt, FaMapMarkerAlt } from "react-icons/fa";
 
 function Contact() {
   const form = useRef();
@@ -13,28 +13,26 @@ function Contact() {
 
     const dateInput = document.createElement("input");
     dateInput.type = "hidden";
-    dateInput.name = "date";
+    dateInput.name = "submitted_at";
     dateInput.value = new Date().toLocaleString();
     form.current.appendChild(dateInput);
 
     emailjs
       .sendForm(
-        "service_y83vwtb",
-        "template_wankx9j",
+        "service_46r6lll",
+        "template_hyglrx5",
         form.current,
-        "hb-1v2bUJb5hn-Kfx",
+        "b7XknN05cL2nlXbNx",
       )
       .then(
-        (result) => {
-          console.log(result.text);
+        () => {
           setSuccess("Message sent successfully! I'll get back to you soon.");
           e.target.reset();
           form.current.removeChild(dateInput);
           setIsSubmitting(false);
           setTimeout(() => setSuccess(""), 5000);
         },
-        (error) => {
-          console.log(error.text);
+        () => {
           setSuccess("Failed to send message. Try again later.");
           form.current.removeChild(dateInput);
           setIsSubmitting(false);
@@ -44,92 +42,138 @@ function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 px-6 relative bg-slate-900/50">
-      <div className="max-w-4xl mx-auto">
+    <section id="contact" className="py-24 px-6 relative section-alt">
+      <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-4 inline-block relative">
+          <h2 className="section-title text-4xl md:text-5xl mb-4 inline-block relative">
             Get In Touch
-            <span className="absolute -bottom-2 left-[5%] w-[90%] h-1 bg-teal-500 rounded-full"></span>
+            <span className="absolute -bottom-2 left-[10%] w-[80%] h-1 bg-accent/70 rounded-full"></span>
           </h2>
-          <p className="text-slate-300 mt-6 max-w-2xl mx-auto text-lg">
-            Have a project inquiry, educational opportunity, or just want to
+          <p className="text-muted mt-6 max-w-2xl mx-auto text-lg">
+            Have a project inquiry, collaboration idea, or just want to
             connect? I'd love to hear from you!
           </p>
         </div>
 
-        <div className="bg-slate-800/50 backdrop-blur-xl p-8 md:p-12 rounded-3xl border border-slate-700/50 shadow-2xl relative overflow-hidden">
-          {/* Subtle glow inside the card */}
-          <div className="absolute top-0 right-0 w-64 h-64 bg-teal-500/10 rounded-full blur-[100px] pointer-events-none"></div>
-
-          <form
-            ref={form}
-            onSubmit={sendEmail}
-            className="flex flex-col gap-6 relative z-10"
-          >
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="flex flex-col gap-2">
-                <label className="text-slate-300 font-medium ml-1">
-                  Your Name
-                </label>
-                <input
-                  type="text"
-                  name="user_name"
-                  placeholder="username"
-                  className="p-4 rounded-xl bg-slate-900/50 border border-slate-700 text-white focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500 transition-all duration-300 placeholder-slate-500"
-                  required
-                />
-              </div>
-
-              <div className="flex flex-col gap-2">
-                <label className="text-slate-300 font-medium ml-1">
-                  Your Email
-                </label>
-                <input
-                  type="email"
-                  name="user_email"
-                  placeholder="user@example.com"
-                  className="p-4 rounded-xl bg-slate-900/50 border border-slate-700 text-white focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500 transition-all duration-300 placeholder-slate-500"
-                  required
-                />
-              </div>
+        <div className="grid lg:grid-cols-12 gap-8 items-stretch">
+          <div className="lg:col-span-4 soft-card rounded-2xl p-7 md:p-8 flex flex-col gap-6">
+            <div>
+              <p className="text-accent text-xs font-bold uppercase tracking-[0.16em] mb-2">
+                Reach me
+              </p>
+              <h3 className="font-display text-2xl font-semibold text-ink">
+                Contact info
+              </h3>
             </div>
 
-            <div className="flex flex-col gap-2">
-              <label className="text-slate-300 font-medium ml-1">
-                Your Message
-              </label>
-              <textarea
-                name="message"
-                placeholder="How can I help you?"
-                rows="5"
-                className="p-4 rounded-xl bg-slate-900/50 border border-slate-700 text-white focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500 transition-all duration-300 resize-none placeholder-slate-500"
-                required
-              />
-            </div>
-
-            <button
-              type="submit"
-              disabled={isSubmitting}
-              className="mt-4 bg-teal-500 hover:bg-teal-400 text-slate-900 font-bold py-4 rounded-xl shadow-[0_0_20px_rgba(20,184,166,0.3)] hover:shadow-[0_0_25px_rgba(20,184,166,0.5)] transition-all duration-300 flex items-center justify-center gap-3 disabled:opacity-70 disabled:cursor-not-allowed group"
+            <a
+              href="mailto:kb2718201@gmail.com"
+              className="flex items-start gap-3 group"
             >
-              {isSubmitting ? "Sending..." : "Send Message"}
-              <FaPaperPlane
-                className={`group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform ${isSubmitting ? "hidden" : "block"}`}
-              />
-            </button>
+              <span className="mt-0.5 w-10 h-10 rounded-xl bg-accent-soft text-accent flex items-center justify-center shrink-0">
+                <FaEnvelope />
+              </span>
+              <span>
+                <span className="block text-xs font-bold uppercase tracking-wider text-muted mb-1">
+                  Email
+                </span>
+                <span className="text-ink font-semibold group-hover:text-accent transition-colors break-all">
+                  kb2718201@gmail.com
+                </span>
+              </span>
+            </a>
 
-            {success && (
-              <div
-                className={`mt-4 p-4 rounded-lg text-center font-medium border border-slate-700/50 backdrop-blur-sm ${
-                  success.includes("successfully")
-                    ? "bg-teal-500/10 text-teal-400"
-                    : "bg-red-500/10 text-red-400"
-                }`}
-              >
-                {success}
+            <a href="tel:+9779849473541" className="flex items-start gap-3 group">
+              <span className="mt-0.5 w-10 h-10 rounded-xl bg-accent-soft text-accent flex items-center justify-center shrink-0">
+                <FaPhoneAlt />
+              </span>
+              <span>
+                <span className="block text-xs font-bold uppercase tracking-wider text-muted mb-1">
+                  Phone
+                </span>
+                <span className="text-ink font-semibold group-hover:text-accent transition-colors">
+                  +977-9849473541
+                </span>
+              </span>
+            </a>
+
+            <div className="flex items-start gap-3">
+              <span className="mt-0.5 w-10 h-10 rounded-xl bg-accent-soft text-accent flex items-center justify-center shrink-0">
+                <FaMapMarkerAlt />
+              </span>
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-muted mb-1">
+                  Location
+                </p>
+                <p className="text-ink font-semibold">Bagamati Province, Nepal</p>
               </div>
-            )}
-          </form>
+            </div>
+          </div>
+
+          <div className="lg:col-span-8 soft-card p-7 md:p-10 rounded-2xl relative overflow-hidden">
+            <form
+              ref={form}
+              onSubmit={sendEmail}
+              className="flex flex-col gap-5 relative z-10"
+            >
+              <div className="grid md:grid-cols-2 gap-5">
+                <div className="flex flex-col gap-2">
+                  <label className="text-ink font-medium text-sm">Your Name</label>
+                  <input
+                    type="text"
+                    name="from_name"
+                    placeholder="Your name"
+                    className="p-3.5 rounded-xl bg-mist/70 border border-line text-ink focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all placeholder:text-muted/60"
+                    required
+                  />
+                </div>
+                <div className="flex flex-col gap-2">
+                  <label className="text-ink font-medium text-sm">Your Email</label>
+                  <input
+                    type="email"
+                    name="reply_to"
+                    placeholder="you@example.com"
+                    className="p-3.5 rounded-xl bg-mist/70 border border-line text-ink focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all placeholder:text-muted/60"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div className="flex flex-col gap-2">
+                <label className="text-ink font-medium text-sm">Your Message</label>
+                <textarea
+                  name="message"
+                  placeholder="How can I help you?"
+                  rows="5"
+                  className="p-3.5 rounded-xl bg-mist/70 border border-line text-ink focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all resize-none placeholder:text-muted/60"
+                  required
+                />
+              </div>
+
+              <button
+                type="submit"
+                disabled={isSubmitting}
+                className="mt-2 btn-primary font-bold py-3.5 rounded-xl flex items-center justify-center gap-3 disabled:opacity-70 disabled:cursor-not-allowed group"
+              >
+                {isSubmitting ? "Sending..." : "Send Message"}
+                <FaPaperPlane
+                  className={`group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform ${isSubmitting ? "hidden" : "block"}`}
+                />
+              </button>
+
+              {success && (
+                <div
+                  className={`p-4 rounded-xl text-center font-medium border ${
+                    success.includes("successfully")
+                      ? "bg-accent-soft border-accent/20 text-accent"
+                      : "bg-red-50 border-red-200 text-red-600"
+                  }`}
+                >
+                  {success}
+                </div>
+              )}
+            </form>
+          </div>
         </div>
       </div>
     </section>
